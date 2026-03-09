@@ -1,0 +1,1 @@
+# abdullahtekpinar.github.io
